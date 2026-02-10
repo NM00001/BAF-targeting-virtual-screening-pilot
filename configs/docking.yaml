@@ -1,0 +1,23 @@
+vina:
+  executable: vina
+  exhaustiveness: 8
+  num_modes: 9
+  energy_range: 3
+
+receptor:
+  path: data/receptor/BAF.pdbqt
+
+grid:
+  center: [23.8, -0.9, 12.1]
+  size: [63.0, 63.0, 69.4]
+
+ligands:
+  input_dir: data/ligands_pdbqt
+  pattern: "*.pdbqt"
+
+output:
+  run_dir: runs/run1
+  results_csv: results.csv
+  log_file: docking.log
+  keep_top_n: 20
+

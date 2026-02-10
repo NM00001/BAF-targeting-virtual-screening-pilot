@@ -1,0 +1,28 @@
+# Docking run configuration template (AutoDock Vina)
+#
+# Notes:
+# - Paths are interpreted relative to the repository root.
+# - This ticket covers docking execution only (no receptor/ligand preparation).
+
+vina:
+  executable: vina
+  exhaustiveness: 8
+  num_modes: 9
+  energy_range: 3
+
+receptor:
+  path: data/receptor/receptor.pdbqt
+
+grid:
+  center: [0.0, 0.0, 0.0]   # Angstrom
+  size: [20.0, 20.0, 20.0] # Angstrom
+
+ligands:
+  input_dir: data/ligands_pdbqt
+  pattern: "*.pdbqt"
+
+output:
+  run_dir: runs/run1
+  results_csv: results.csv
+  log_file: docking.log
+  keep_top_n: 20

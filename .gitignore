@@ -1,0 +1,66 @@
+# Docking outputs (exclude heavy generated files)
+runs/
+data/ligands_pdbqt/
+data/ligands_sdf/
+
+# Receptor intermediate files
+data/receptor/*.pdbqt
+data/receptor/*.pdb
+
+# Large molecule structure files
+*.pdbqt
+*.mol2
+*.smi
+
+# ChEMBL generated SDF (regenerable)
+data/chembl/*.sdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Conda / virtual environments
+.env/
+venv/
+.conda/
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# --- Extras (safe defaults) ---
+Thumbs.db
+*.py[cod]
+*.pyd
+*.so
+.Python
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+ENV/
+.ipynb_checkpoints/
+outputs/
+work/
+tmp/
+scratch/
+*.dcd
+*.xtc
+*.trr
+*.nc
+*.netcdf
+*.h5
+*.hdf5
+*.tpr
+*.edr
+*.cpt
+\#*\#

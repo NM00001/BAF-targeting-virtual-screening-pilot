@@ -1,0 +1,24 @@
+vina:
+  executable: vina
+  exhaustiveness: 8
+  num_modes: 9
+  energy_range: 3
+receptor:
+  path: data/receptor/BAF_LEM_interface.pdbqt
+grid:
+  center:
+  - 138.0
+  - -1.0
+  - -0.3
+  size:
+  - 24.6
+  - 37.6
+  - 37.2
+ligands:
+  input_dir: data/ligands_pdbqt
+  pattern: '*.pdbqt'
+output:
+  run_dir: runs/chembl_screen_baf_lem
+  results_csv: results.csv
+  log_file: docking.log
+  keep_top_n: 20

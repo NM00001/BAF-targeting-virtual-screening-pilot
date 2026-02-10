@@ -1,0 +1,13 @@
+Target: BAF–LEM interface
+Structure: PDB 2ODG
+Docking software: AutoDock Vina v1.2.5
+Ligand source: ChEMBL
+Number of ligands screened: 963
+Failed dockings: 37
+
+Pipeline steps:
+1. fetch_chembl_subset.py
+2. prepare_ligands.py
+3. prepare_baf_lem_target.py
+4. run_screening.py
+5. analyze_results.py

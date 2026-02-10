@@ -1,0 +1,11 @@
+rank,chembl_id,score_kcal_mol,molecular_weight,logP,smiles
+1,CHEMBL7967,-7.553,477.550,2.810,CC1(C(=O)Nc2ccc(-c3ccccc3S(N)(=O)=O)cc2)CC(c2cccc(C(=N)N)c2)=NO1
+2,CHEMBL266472,-7.344,445.480,4.330,C/C(=C\C=C\Cn1oc(=O)[nH]c1=O)c1cccc(OCc2nc(-c3ccccc3)oc2C)c1
+3,CHEMBL6748,-7.193,473.410,4.490,C/C(=C\Cn1oc(=O)[nH]c1=O)c1cccc(OCc2coc(-c3ccc(C(F)(F)F)cc3)n2)c1
+4,CHEMBL266039,-7.140,368.520,4.730,c1ccc(CCN2CCN3CC(c4ccccc4)c4ccccc4C3C2)cc1
+5,CHEMBL266874,-7.064,487.430,4.970,Cc1oc(-c2ccc(C(F)(F)F)cc2)nc1COc1cccc(/C=C/C(C)n2oc(=O)[nH]c2=O)c1
+6,CHEMBL9388,-7.064,493.520,4.860,CCOC(=O)c1cccc(NC(=O)NNc2nc3ccccc3c(=O)n2-c2cccc3ccccc23)c1
+7,CHEMBL7083,-7.061,406.400,2.860,C/C(=C\Cn1oc(=O)[nH]c1=O)c1cccc(OCc2noc(-c3ccccc3)n2)c1
+8,CHEMBL269120,-7.041,418.450,4.660,C/C(=C\CC1OC(=O)NC1=O)c1cccc(OCc2nc(-c3ccccc3)oc2C)c1
+9,CHEMBL6599,-6.988,487.430,4.790,C/C(=C\Cn1oc(=O)[nH]c1=O)c1ccc(OCc2nc(-c3ccc(C(F)(F)F)cc3)oc2C)cc1
+10,CHEMBL6765,-6.966,419.440,3.780,C/C(=C\Cn1oc(=O)[nH]c1=O)c1cccc(OCc2nc(-c3ccccc3)oc2C)c1
